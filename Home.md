@@ -4,8 +4,8 @@ Welcome to the asset-management wiki!
 Providing simple asset management process for small business
 
 # Features
-## Person management (CRU)
-Manage all people in organization
+## Employee management (CRU)
+Manage all employees in organization
 A person has following information:
  * First Name
  * Last Name
