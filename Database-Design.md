@@ -8,5 +8,7 @@
  * EmployeeStatus(id, status)
  * AssetCategory (id, category)
  * AssetStatus (id, status)
- * Provider (id, provider, address, 
- * Asset(id, employeeId, categoryId, statusId, Model, Serial, acquiredDate, expiredDate, soldDate, purchasedDate)
+ * Provider (id, provider, address, email, telephone, referenceEmployeeId)
+ * Asset(id, employeeId, categoryId, statusId, Model, Serial, acquiredDate, expiredDate, soldDate, purchasedDate, purchasedPrice)
+ * Depreciation(id, assetId, depreciationDate, depreciationAmount)
+ * Maintenance(id, assetId, maintenanceDate, description, performedBy, cost)
